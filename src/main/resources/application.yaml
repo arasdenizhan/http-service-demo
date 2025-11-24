@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: http-service-demo
+
+currency-api:
+  url: https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api
